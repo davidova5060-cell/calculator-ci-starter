@@ -35,7 +35,6 @@ from calculator import Calculator
 ])
 def test_divide_parametrized(calc, a, b, expected):
     """Тест деления дробных и отрицательных чисел с параметризацией."""
-    # Используем approx для сравнения чисел с плавающей точкой
     assert calc.divide(a, b) == pytest.approx(expected)
 
 @pytest.mark.parametrize("a, b, expected", [
