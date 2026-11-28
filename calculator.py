@@ -20,4 +20,4 @@ class Calculator:
         
         if b == 0:
             raise ValueError("Деление на ноль недопустимо")
-        return 0.0
+        return a / b
