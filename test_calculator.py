@@ -27,10 +27,6 @@ def test_divide_by_zero(calc):
 import pytest
 from calculator import Calculator
 
-# ... (ваши старые тесты остаются здесь) ...
-
-# НОВЫЕ ТЕСТЫ С ПАРАМЕТРИЗАЦИЕЙ:
-
 @pytest.mark.parametrize("a, b, expected", [
     (10.5, 2.5, 4.2),
     (-9.0, 3.0, -3.0),
